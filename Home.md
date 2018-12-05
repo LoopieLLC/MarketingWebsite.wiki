@@ -27,7 +27,8 @@ Welcome to the MarketingWebsite wiki!
    - our location
 
  - login / signup 
-
+   - login for customer
+   - link to the washer driver stuff
 ## loopie washer tools
 
 washer.loopie.io 
