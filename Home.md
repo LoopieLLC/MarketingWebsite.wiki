@@ -7,7 +7,7 @@ Welcome to the MarketingWebsite wiki!
    - beta launch / join loopie
    - why loopie /what is loopie
    - pricing
-
+   - want to work for us? click here
 
  - pricing
    - landing
