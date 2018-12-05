@@ -2,7 +2,7 @@ Welcome to the MarketingWebsite wiki!
 
 # proposed new sitemap (loopie.io)
 
-## main menu
+## main information place
  - home (short blurb)
    - beta launch / join loopie
    - why loopie /what is loopie
