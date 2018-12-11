@@ -1,5 +1,9 @@
 Welcome to the MarketingWebsite wiki!
 
+# mockups
+
+![damn](https://i.imgur.com/oAJCSTJ.png)
+
 # proposed new sitemap (loopie.io)
 
 ## main information place
