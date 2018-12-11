@@ -1,7 +1,7 @@
 ##the ideals:
 
  - user friendly
-
+ - correct scaling on devices - important
 
 ##look and feel
 
@@ -13,3 +13,4 @@
 ##features?
 
  - parallax
+ - header text changes color 
