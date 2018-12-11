@@ -14,3 +14,7 @@
 
  - parallax
  - header text changes color 
+ - fixed header
+
+##moodboard
+
