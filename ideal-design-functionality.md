@@ -8,3 +8,8 @@
  - modern
  - stand out from competing services
  - use of brand colors
+
+
+##features?
+
+ - parallax
