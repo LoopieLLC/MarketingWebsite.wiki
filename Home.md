@@ -3,7 +3,7 @@ Welcome to the MarketingWebsite wiki!
 # mockups
 
 ![damn](https://i.imgur.com/C3QjgR0.png)
-
+![](https://i.imgur.com/BWOGbYJ.png)
 # proposed new sitemap (loopie.io)
 
 ## main information place
