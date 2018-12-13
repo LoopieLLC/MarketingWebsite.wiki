@@ -2,6 +2,8 @@ Welcome to the MarketingWebsite wiki!
 
 # mockups
 
+the things on the sides (socail icons etc) scroll as u scroll
+
 ![damn](https://i.imgur.com/C3QjgR0.png)
 ![](https://i.imgur.com/BWOGbYJ.png)
 ![](https://i.imgur.com/zQS9zrS.png)
