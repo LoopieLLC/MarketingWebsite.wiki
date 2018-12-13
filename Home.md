@@ -4,6 +4,8 @@ Welcome to the MarketingWebsite wiki!
 
 ![damn](https://i.imgur.com/C3QjgR0.png)
 ![](https://i.imgur.com/BWOGbYJ.png)
+![](https://i.imgur.com/zQS9zrS.png)
+
 # proposed new sitemap (loopie.io)
 
 ## main information place
