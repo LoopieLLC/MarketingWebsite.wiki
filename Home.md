@@ -6,8 +6,9 @@ Welcome to the MarketingWebsite wiki!
 the things on the sides (socail icons etc) scroll as u scroll
 
 ![damn](https://i.imgur.com/i0jbRMR.jpg)
-![](https://i.imgur.com/MW82X1D.png)
-![](https://i.imgur.com/p7corJF.png)
+![](https://i.imgur.com/CAnbxWU.jpg)
+![](https://i.imgur.com/pQZf9Ho.jpg)
+
 
 # proposed new sitemap (loopie.io)
 
