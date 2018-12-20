@@ -2,6 +2,7 @@ Welcome to the MarketingWebsite wiki!
 
 # mockups
 
+[mockup link](https://www.figma.com/file/Gy7leZgzR9UfShKtwjq2sVzX/loopie-washer-web-portal?node-id=211%3A607)
 the things on the sides (socail icons etc) scroll as u scroll
 
 ![damn](https://i.imgur.com/i0jbRMR.jpg)
