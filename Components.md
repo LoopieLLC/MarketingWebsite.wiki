@@ -1,4 +1,4 @@
-> Buttons:
+Buttons:
 props:
 * background color
 * foreground color
