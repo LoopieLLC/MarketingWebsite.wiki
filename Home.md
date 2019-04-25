@@ -8,7 +8,8 @@ Current Loopie websites:
 # mockups
 
 [mockup link](https://www.figma.com/file/Gy7leZgzR9UfShKtwjq2sVzX/loopie-washer-web-portal?node-id=211%3A607)
-the things on the sides (socail icons etc) scroll as u scroll
+the things on the sides (socail icons etc) scroll as u scroll   
+[mockup link 2](https://www.figma.com/file/BUymFyXee2sooInDKHdX0RYu/Untitled?node-id=15%3A49)
 
 ![damn](https://i.imgur.com/TBjGTID.png)
 ![](https://i.imgur.com/CAnbxWU.jpg)
