@@ -2,8 +2,8 @@ Welcome to the MarketingWebsite wiki!
 
 Current Loopie websites:
 
-https://loopielaundry.com/
-http://www.loopie.us/
+- https://loopielaundry.com/
+- http://www.loopie.us/
 
 # mockups
 
