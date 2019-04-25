@@ -1,5 +1,10 @@
 Welcome to the MarketingWebsite wiki!
 
+Current Loopie websites:
+
+https://loopielaundry.com/
+http://www.loopie.us/
+
 # mockups
 
 [mockup link](https://www.figma.com/file/Gy7leZgzR9UfShKtwjq2sVzX/loopie-washer-web-portal?node-id=211%3A607)
