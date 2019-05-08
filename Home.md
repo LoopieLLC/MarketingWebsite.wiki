@@ -30,21 +30,27 @@ the things on the sides (socail icons etc) scroll as u scroll
    - consumer pricing
    - commercial pricing
    - discount, if any
-   - 
    - our different options
+
  - about us
    - about the company
    - company members
-   - 
+   - commercial laundry
 
  - contact
    - join us as a wahser or driver
    - contact us
    - our location
 
+ - FAQ 
+
  - login / signup 
    - login for customer
    - link to the washer driver stuff
+
+
+
+
 ## loopie washer tools
 
 washer.loopie.io 
